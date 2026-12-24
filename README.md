@@ -282,6 +282,7 @@
 | [0050-powx-n](https://github.com/hashithhh/leetcode-solutions/tree/master/0050-powx-n) |
 | [0149-max-points-on-a-line](https://github.com/hashithhh/leetcode-solutions/tree/master/0149-max-points-on-a-line) |
 | [0264-ugly-number-ii](https://github.com/hashithhh/leetcode-solutions/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/hashithhh/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/hashithhh/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/hashithhh/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/hashithhh/leetcode-solutions/tree/master/0836-rectangle-overlap) |
@@ -776,4 +777,8 @@
 |  |
 | ------- |
 | [0882-reachable-nodes-in-subdivided-graph](https://github.com/hashithhh/leetcode-solutions/tree/master/0882-reachable-nodes-in-subdivided-graph) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/hashithhh/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
